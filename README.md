@@ -2,7 +2,7 @@
 
 **BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
-Öğretmen ve öğrenci görünümlerinde ders, ödev, duyuru, tartışma ve takvim akışlarını deneyin.
+AkademiLMS, ders içeriklerinin, ödevlerin ve değerlendirmelerin yönetildiği bir öğrenme yönetim sistemidir. Öğretmenler ders açabilir, katılım taleplerini değerlendirebilir ve ödevlere geri bildirim verebilir. Öğrenciler ders materyallerine erişebilir, tartışmalara katılabilir ve teslim tarihlerini takvim üzerinden takip edebilir.
 
 ## İlk kurulum
 
@@ -18,7 +18,7 @@ npm run dev
 
 [Uygulamayı localhost üzerinde açın](http://localhost:3000). Sunucuyu durdurmak için **Ctrl+C** kullanın. Sonraki açılışlarda proje klasöründe yalnızca `npm run dev` çalıştırın.
 
-## İlk deneme
+## Kullanım
 
 Giriş sayfasındaki örnek hesaplardan birini seçin. Öğretmen olarak ders açabilir, öğrenci olarak katılım isteği gönderebilirsiniz. İki rolü birlikte sınamak için farklı tarayıcı profilleri kullanın.
 
@@ -36,4 +36,4 @@ Kurulum betiği yerel bir oturum anahtarı üretir. İlk açılışta `data/db.j
 
 ---
 
-Bu örnek, derste öğretmen bilgisayarında yapay zekâ desteğiyle geliştirildi. Ders yönergesi özgün ödev koşullarını içerir. Bu sürüm tek bilgisayarda yerel kullanım içindir. Bulut kurulumu gerekmez. Gerçek kişisel verileri ve gizli anahtarları depoya eklemeyin.
+Bu sürüm, bulut hizmeti yapılandırması gerektirmeden yerel ortamda çalışır. Kişisel veriler ve gizli anahtarlar sürüm kontrolü dışında tutulmalıdır.
