@@ -1,6 +1,6 @@
 # AkademiLMS
 
-**BTÖ-303 · Ara uygulama 5** · [Ders yönergesi](26-27-bto-303-ara-uygulama-5.md) · [Ders notları](docs/ders-notlari.md)
+**BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
 Öğretmen ve öğrenci görünümlerinde ders, ödev, duyuru, tartışma ve takvim akışlarını deneyin.
 
@@ -9,8 +9,8 @@
 Git, Node.js 24 LTS ve npm gerekir. Aşağıdaki komutları yeni bir klasör oluşturabileceğiniz bir terminalde çalıştırın.
 
 ```bash
-git clone https://github.com/mertronot/bto303-ara-5.git
-cd bto303-ara-5
+git clone https://github.com/mertronot/akademi-lms.git
+cd akademi-lms
 npm ci
 node setup.cjs
 npm run dev

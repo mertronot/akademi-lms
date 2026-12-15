@@ -1,6 +1,6 @@
 > Dersteki özgün geliştirme notlarıdır. Güncel yerel kurulum için [README](../README.md) dosyasını izleyin.
 
-# AkademiLMS — BTÖ-303 Ara Uygulama 5 (E-Öğrenme Ortamı)
+# AkademiLMS — BTÖ-303 (E-Öğrenme Ortamı)
 
 Moodle'dan esinlenen, **Yazılım ve Yapay Zekâ Akademisi** temalı beş modüllü e-öğrenme ortamı. Next.js (App Router), TipTap biçimli metin editörü, `sanitize-html` XSS koruma katmanı ve bulut PostgreSQL (Neon / Supabase) + yerel otomatik yedek veri tabanı mimarisiyle geliştirilmiştir.
 

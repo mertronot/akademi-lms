@@ -6,7 +6,7 @@ import { Navbar } from "@/components/Navbar";
 export const metadata: Metadata = {
   title: "AkademiLMS — Yazılım ve Yapay Zekâ E-Öğrenme Ortamı",
   description:
-    "BTÖ-303 Ara Uygulama 5 — Beş modüllü e-öğrenme ve ders yönetim ortamı",
+    "BTÖ-303 — Beş modüllü e-öğrenme ve ders yönetim ortamı",
 };
 
 export const dynamic = "force-dynamic";
@@ -30,7 +30,7 @@ export default async function RootLayout({
             <span>
               <strong>AkademiLMS</strong> · Yazılım ve Yapay Zekâ Akademisi E-Öğrenme Platformu
             </span>
-            <span>BTÖ-303 · Ara Uygulama 5 · Beş Modüllü LMS</span>
+            <span>BTÖ-303 · Beş Modüllü LMS</span>
           </div>
         </footer>
       </body>
